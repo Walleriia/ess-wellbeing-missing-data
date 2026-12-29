@@ -1,0 +1,10 @@
+# ESS data must not be redistributed: download it yourself (see README)
+*.sav
+*.RData
+*.RDataTmp*
+.Rhistory
+.Rproj.user/
+# full thesis text is not published
+*.doc
+*.docx
+*.pdf

@@ -1,0 +1,45 @@
+
+Call:
+glm(formula = formula_model, family = binomial, data = podzial_SE_lw$train, 
+    weights = anweight)
+
+Coefficients:
+                        Estimate Std. Error z value Pr(>|z|)    
+(Intercept)            1.197e+01  7.922e+02   0.015 0.987941    
+agea                   1.620e-01  3.304e-02   4.902 9.47e-07 ***
+I(agea^2)             -1.313e-03  3.239e-04  -4.053 5.07e-05 ***
+factor(hinctnta)2     -1.107e-01  7.321e-01  -0.151 0.879861    
+factor(hinctnta)3     -1.842e-01  6.607e-01  -0.279 0.780469    
+factor(hinctnta)4      7.820e-01  6.952e-01   1.125 0.260609    
+factor(hinctnta)5      1.446e-01  6.249e-01   0.231 0.816956    
+factor(hinctnta)6      6.959e-01  6.262e-01   1.111 0.266442    
+factor(hinctnta)7      6.980e-01  6.155e-01   1.134 0.256822    
+factor(hinctnta)8      9.748e-01  6.805e-01   1.433 0.151994    
+factor(hinctnta)9      9.395e-01  6.121e-01   1.535 0.124853    
+factor(hinctnta)10     4.390e-01  6.263e-01   0.701 0.483355    
+factor(health)2       -7.177e-01  3.967e-01  -1.809 0.070427 .  
+factor(health)3       -1.973e+00  4.340e-01  -4.545 5.49e-06 ***
+factor(health)4       -3.029e+00  5.686e-01  -5.326 1.00e-07 ***
+factor(health)5       -3.775e+00  1.131e+00  -3.338 0.000844 ***
+factor(sclmeet)2      -1.337e+01  7.922e+02  -0.017 0.986538    
+factor(sclmeet)3      -1.398e+01  7.922e+02  -0.018 0.985920    
+factor(sclmeet)4      -1.459e+01  7.922e+02  -0.018 0.985307    
+factor(sclmeet)5      -1.411e+01  7.922e+02  -0.018 0.985786    
+factor(sclmeet)6      -1.421e+01  7.922e+02  -0.018 0.985689    
+factor(sclmeet)7      -1.399e+01  7.922e+02  -0.018 0.985909    
+rlgdgr_grupa1_niska    2.836e-01  3.020e-01   0.939 0.347760    
+rlgdgr_grupa2_srednia  5.438e-01  4.845e-01   1.123 0.261648    
+rlgdgr_grupa3_wysoka   1.649e+00  4.818e-01   3.422 0.000621 ***
+uemp3m_bin            -1.054e-01  2.862e-01  -0.368 0.712707    
+gndrKobieta           -3.068e-01  2.593e-01  -1.183 0.236654    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 536.92  on 819  degrees of freedom
+Residual deviance: 416.13  on 793  degrees of freedom
+AIC: 522.24
+
+Number of Fisher Scoring iterations: 14
+

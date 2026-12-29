@@ -1,0 +1,5 @@
+Model,AUC,Accuracy,Precision,Recall,F1,N_train,N_test
+Polska — Listwise deletion,0.726,0.7592,0.7962,0.9214,0.8543,697,299
+Polska — MICE,0.7519,0.7879,0.8075,0.9585,0.8765,1002,429
+Szwecja — Listwise deletion,0.7306,0.8689,0.8787,0.9834,0.9281,820,351
+Szwecja — MICE,0.7574,0.8424,0.8551,0.9773,0.9121,858,368
